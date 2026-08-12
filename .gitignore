@@ -18,3 +18,9 @@ docs/
 .env
 .env.*
 !.env.example
+
+.Ds_store
+zkout/
+
+broadcast/
+lib/
